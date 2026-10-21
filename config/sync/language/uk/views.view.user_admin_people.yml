@@ -10,7 +10,7 @@ display:
         name:
           label: "Ім'я користувача"
         status:
-          label: Стан
+          label: Статус
           settings:
             format_custom_false: Заблоковано
             format_custom_true: Активно
@@ -48,7 +48,7 @@ display:
       filters:
         status:
           group_info:
-            label: Стан
+            label: Статус
             group_items:
               1:
                 title: Активно
